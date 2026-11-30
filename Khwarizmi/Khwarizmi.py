@@ -1,14 +1,19 @@
-# The words that I know
-words = 100
-# First day
-days = 0
-# How many words I want to learn
-while words < 1000:
-# The percentage of the words that I will forget each day
-    words -= words * 0.02
-# The number of words that I will learn each day
-    words += 30
-# How many days it will take to learn 1000 words
-    days += 1
-# Printing the number of days it will take to learn 1000 words and the number of words I will know at that time
-print(days, round(words, 1))
+# Defining the prices and variables
+prices = [2, 25, 10, 4, 22, 13]
+total = 0
+above_ten = 0
+for price in prices:
+    print(price)
+    total += price
+    average = total / len(prices)
+    if price > 10:
+        above_ten += 1
+
+# Total of all prices
+print("Total of all prices is:", total)
+
+# Average of all prices
+print("Average of the numbers is:", round(average, 2))
+
+# Prices above 10
+print("Count of prices above 10 is:", above_ten) 
